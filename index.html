@@ -1,1 +1,41 @@
 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agateka - Opportunités pour Réfugiés en Ouganda</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f5f5f5;margin:0;padding:0}
+header{background:#1a73e8;color:white;padding:25px;text-align:center}
+header h1{margin:0;font-size:32px}
+.container{max-width:800px;margin:20px auto;padding:0 15px}
+.card{background:white;border-radius:12px;padding:18px;margin-bottom:15px;box-shadow:0 2px 8px rgba(0,0,0,0.1)}
+.card h3{margin:0 0 5px;color:#1a73e8}
+.badge{background:#ff9800;color:white;padding:4px 10px;border-radius:20px;font-size:12px}
+.btn{display:inline-block;background:#1a73e8;color:white;padding:10px 18px;border-radius:8px;text-decoration:none;margin-top:10px;font-weight:bold}
+.search{width:100%;padding:12px;border-radius:10px;border:1px solid #ddd;margin-bottom:20px;font-size:16px}
+footer{text-align:center;padding:20px;color:#777}
+</style>
+</head>
+<body>
+<header>
+<h1>🌍 Agateka</h1>
+<p>Pour les réfugiés en Ouganda. Trouvez une opportunité et postulez via son lien.</p>
+</header>
+<div class="container">
+<input class="search" type="text" id="search" placeholder="🔍 Rechercher : emploi, bourse, stage..." onkeyup="filter()">
+<div id="list">
+<div class="card"><span class="badge">J-6</span><h3>Agent de terrain</h3><p><b>Medical Teams International</b> • Kampala</p><p>Emploi - Santé communautaire</p><a class="btn" href="https://medicalteams.org" target="_blank">Postuler →</a></div>
+<div class="card"><span class="badge">J-10</span><h3>Bourse de formation</h3><p><b>Windle Trust Uganda</b> • Ouganda</p><p>Bourse - Formation professionnelle</p><a class="btn" href="https://windletrustuganda.org" target="_blank">Postuler →</a></div>
+<div class="card"><span class="badge">J-13</span><h3>Bourse de master</h3><p><b>Makerere University</b> • Kampala</p><p>Bourse - Master</p><a class="btn" href="https://mak.ac.ug" target="_blank">Postuler →</a></div>
+<div class="card"><span class="badge">J-18</span><h3>Assistant administratif</h3><p><b>Danish Refugee Council</b> • Ouganda</p><p>Emploi - Administration</p><a class="btn" href="https://drc.ngo" target="_blank">Postuler →</a></div>
+<div class="card"><span class="badge">J-21</span><h3>Stage en logistique</h3><p><b>Norwegian Refugee Council</b> • Ouganda</p><p>Stage - Logistique</p><a class="btn" href="https://nrc.no" target="_blank">Postuler →</a></div>
+</div>
+</div>
+<footer>Projet Agateka - Ouganda - Décembre 2026</footer>
+<script>
+function filter(){let q=document.getElementById('search').value.toLowerCase();let cards=document.querySelectorAll('.card');cards.forEach(c=>{c.style.display=c.innerText.toLowerCase().includes(q)?'block':'none'})}
+</script>
+</body>
+</html>
